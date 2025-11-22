@@ -1,0 +1,8 @@
+# GCC
+*.exe
+*.a
+*.o
+*.dll
+
+# Archivos build
+/build/
